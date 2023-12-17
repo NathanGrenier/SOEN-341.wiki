@@ -3,5 +3,5 @@
 * TypeScript: https://www.typescriptlang.org/docs/
 * React: https://react.dev/learn
 * Prisma (ORM): https://www.prisma.io/docs/orm
-* Tailwind:
+* Tailwind: https://tailwindcss.com/docs/installation
 * shadcn/ui (Component Library): https://ui.shadcn.com/
