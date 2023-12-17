@@ -3,3 +3,6 @@
 * JavaScript: https://javascript.info/
 * TypeScript: https://www.typescriptlang.org/docs/
 * React: https://react.dev/learn
+* Prisma (ORM): https://www.prisma.io/docs/orm
+* Tailwind:
+* shadcn/ui (Component Library): https://ui.shadcn.com/
