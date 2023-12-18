@@ -1,4 +1,4 @@
-### Welcome to the SOEN-341_SiteName wiki! 
+## Welcome to the SOEN-341_SiteName wiki! ##
 
 The wiki contains in-depth documentation of the project as well as learning resources for anyone who wants to contribute. 
 
