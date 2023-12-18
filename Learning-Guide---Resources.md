@@ -1,5 +1,5 @@
 ## Svelte Kit + Svelte
-* [Svelte Documentation](https://learn.svelte.dev/tutorial/welcome-to-svelte)
+* [Svelte Interactive Guide](https://learn.svelte.dev/tutorial/welcome-to-svelte)
 * [Svelte Kit Documentation](https://kit.svelte.dev/docs)
 
 ## PostgreSQL
