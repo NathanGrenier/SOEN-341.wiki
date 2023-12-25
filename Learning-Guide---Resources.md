@@ -46,5 +46,5 @@ The Prisma docs are very in-depth. Therefore, you can just read the introduction
 ## Tailwind CSS
 * [Tailwind CSS Installation Guide](https://tailwindcss.com/docs/installation)
 
-## shadcn/ui
-* [shadcn/ui Component Library](https://ui.shadcn.com/)
+## shadcn-svelte
+* [shadcn-svelte Component Library](https://www.shadcn-svelte.com/)
