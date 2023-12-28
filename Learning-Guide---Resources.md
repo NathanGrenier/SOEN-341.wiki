@@ -26,7 +26,7 @@
 The Prisma docs are very in-depth. Therefore, you can just read the introduction and any other sections that you need to understand to implement what you're working on.
 
 ## Unit Testing
-* [TODO: Link Placeholder]
+* Unit testing with [Vitest](https://vitest.dev/)
 
 ## Prettier
 * [Prettier Documentation](https://prettier.io/docs/en/index.html)
