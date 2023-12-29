@@ -8,7 +8,7 @@
 * **Tailwind CSS**: A utility-first CSS framework for rapidly building custom designs directly in your markup.
 
 ## Component Library
-* **[TODO]**: Placeholder for a pre-made component library, which will provide reusable UI components.
+* **Skeleton UI**: Provides pre-made components and style tokens for the site.
 
 ## Relational Database
 * **PostgreSQL (Containerized)**: A containerized version of PostgreSQL database, offering a robust and scalable solution for managing application data.
