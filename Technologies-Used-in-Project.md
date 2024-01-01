@@ -29,6 +29,13 @@
 * **zod**: A library for validating and parsing runtime data, ensuring the data matches the expected schema.
 
 ## Deployment
-* **[TODO]**: Placeholder for the deployment platform. Deployment will be automated through GitHub actions.
+Deployments to all environments (preview, production) are automated using GitHub actions.
+### Serverless Application Deployment
+* **Vercel**: Deployment platform for our application. Serves our site and hosts it's serverless functions. 
+
+
+### Serverless Database Hosting
+
+* **Neon**: Manages multiple PostgreSQL databases for each deployment.
 
 
