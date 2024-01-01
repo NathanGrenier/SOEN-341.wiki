@@ -17,9 +17,6 @@
 * [Svelte Interactive Guide](https://learn.svelte.dev/tutorial/welcome-to-svelte)
 * [Svelte Kit Documentation](https://kit.svelte.dev/docs)
 
-## PostgreSQL
-* [PostgreSQL Documentation](https://www.postgresql.org/docs/)
-
 ## Prisma
 * [Prisma ORM Documentation](https://www.prisma.io/docs/orm)
 
@@ -28,23 +25,14 @@ The Prisma docs are very in-depth. Therefore, you can just read the introduction
 ## Unit Testing
 * Unit testing with [Vitest](https://vitest.dev/)
 
-## Prettier
-* [Prettier Documentation](https://prettier.io/docs/en/index.html)
-
-## ESLint
-* [ESLint User Guide](https://eslint.org/docs/user-guide/getting-started)
-
 ## TypeScript
 * [TypeScript Documentation](https://www.typescriptlang.org/docs/)
 
 ## zod
 * [zod Documentation](https://zod.dev/docs)
 
-## Deployment
-* [TODO: Link Placeholder]
-
 ## Tailwind CSS
 * [Tailwind CSS Installation Guide](https://tailwindcss.com/docs/installation)
 
-## shadcn-svelte
-* [shadcn-svelte Component Library](https://www.shadcn-svelte.com/)
+## Skeleton UI
+* [skeleton.dev](https://www.skeleton.dev/docs/introduction)
