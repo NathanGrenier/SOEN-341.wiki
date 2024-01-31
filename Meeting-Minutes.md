@@ -1,4 +1,4 @@
-# Meeting Notes - Meeting 1
+# Meeting 1
 
 <table align="center">
   <tr>
