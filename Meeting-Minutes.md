@@ -43,18 +43,10 @@
 | 8 | Wireframes Production - We are waiting until Friday to determine who and how we will be producing the wireframes (both front and backend related ones).|
 
 
-
-3. **Action Items:**
-
-| Action Item | Responsible | Deadline     | Details                                              |
-|--------------|-------------|--------------|------------------------------------------------------|
-| 1            | Nirav       | 31/01/2024   | Write notes for the first meeting.                   |
-| 2            | Brian       | N/A          | Design database schemas using Prismalizer.           |
-
-4. **Decisions Made:**
+3. **Decisions Made:**
 
 | Decision     | Responsible | Details                                              |
 |--------------|-------------|------------------------------------------------------|
 | 1            | David       | David created immediate issues for Sprint 1.         |
-| 2            | Brian       | Brian assigned to design database schemas for Sprint 1.|
+| 2            | Brian       | Brian assigned to design database schemas. |
 
