@@ -1,4 +1,7 @@
-## Meeting 1
+<a id="top"></a>
+
+## [Meeting 1](#top)
+
 
 <table align="center">
   <tr>
@@ -29,7 +32,7 @@
 | :x: Absent | - |
 
 
-2. **Key Discussion Points:**
+2. **Key Discussion Points:** 
 
 | Point | Description |
 |-------|------------------------------------------------------------|
@@ -42,7 +45,7 @@
 | 7 | User Story Assignment - We have divided the six main user stories of the first sprint among the six members.|
 | 8 | Wireframes Production - We are waiting until Friday to determine who and how we will be producing the wireframes (both front and backend related ones).|
 
-## Meeting 2
+## [Meeting 2](#top)
 
 <table align="center">
   <tr>
