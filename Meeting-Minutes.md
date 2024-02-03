@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-## [Meeting 1](#top)
+## Meeting 1
 
 
 <table align="center">
@@ -45,7 +45,9 @@
 | 7 | User Story Assignment - We have divided the six main user stories of the first sprint among the six members.|
 | 8 | Wireframes Production - We are waiting until Friday to determine who and how we will be producing the wireframes (both front and backend related ones).|
 
-## [Meeting 2](#top)
+[Back to Top](#top)
+
+## Meeting 2
 
 <table align="center">
   <tr>
@@ -94,3 +96,4 @@
 | 14 | Hyperlinking - "Planning for Sprint 2" needs to be hyperlinked to the list of labeled issue items.|
 | 15 | Database Schema Visualization - Brian and Nathan explained initial database schemas using Prismalizer.|
 
+[Back to Top](#top)
