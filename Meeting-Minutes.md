@@ -1,38 +1,58 @@
 <a id="top"></a>
+Welcome to our meeting minutes documentation! 
+
+In this section, we aim to provide a comprehensive overview of our meeting proceedings through a structured and organized approach. 
+
+The "Meeting Information" and "Rolecall" tables serve as the anchors, clearly presenting vital details such as the date, time, and format of each meeting. 
+
+The "Key Discussion Points" section employs a structured table to spotlight the primary topics discussed during the meeting. 
 
 ## Meeting 1
 
-
-<table align="center">
+<table align="center" cellspacing="0" cellpadding="0">
   <tr>
-    <th colspan="2">Meeting Information</th>
-  </tr>
-  <tr>
-    <td>Meeting Date</td>
-    <td>31/01/2024</td>
-  </tr>
-  <tr>
-    <td>Meeting Time</td>
-    <td>10:00 AM - 11:00 AM (1h)</td>
-  </tr>
-  <tr>
-    <td>Meeting Format</td>
-    <td>In Person</td>
+    <td>
+      <table>
+        <tr>
+          <th colspan="2">Meeting Information</th>
+        </tr>
+        <tr>
+          <td>Meeting Date</td>
+          <td>31/01/2024</td>
+        </tr>
+        <tr>
+          <td>Meeting Time</td>
+          <td>10:00 AM - 11:00 AM (1h)</td>
+        </tr>
+        <tr>
+          <td>Meeting Format</td>
+          <td>In Person</td>
+        </tr>
+      </table>
+    </td>
+    <td>
+      <table align="center">
+        <tr>
+          <th colspan="2">Roll Call</th>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <th>Attendee</th>
+        </tr>
+        <tr>
+          <td>:white_check_mark: Present</td>
+          <td>David, Annabel, Nirav, Nathan, Brian, Jeremy</td>
+        </tr>
+        <tr>
+          <td>:x: Absent</td>
+          <td>-</td>
+        </tr>
+      </table>
+    </td>
   </tr>
 </table>
 
-
-
-### Agenda Items
-1. **Introduction and Roll Call:**
-
-| Status             | Attendee  |
-|--------------------|-----------|
-| :white_check_mark: Present | David, Annabel, Nirav, Nathan, Brian, Jeremy |
-| :x: Absent | - |
-
-
-2. **Key Discussion Points:** 
+### Key Discussion Points
 
 | Point | Description |
 |-------|------------------------------------------------------------|
@@ -49,10 +69,13 @@
 
 ## Meeting 2
 
-<table align="center">
+<table align="center" cellspacing="0" cellpadding="0">
   <tr>
-    <th colspan="2">Meeting Information</th>
-  </tr>
+    <td>
+      <table>
+        <tr>
+          <th colspan="2">Meeting Information</th>
+        </tr>
   <tr>
     <td>Meeting Date</td>
     <td>03/02/2024</td>
@@ -60,23 +83,35 @@
   <tr>
     <td>Meeting Time</td>
     <td>6:00 PM - 7:10 PM (1h 10m)</td>
-  </tr>
-  <tr>
-    <td>Meeting Format</td>
-    <td>In Person</td>
+        <tr>
+          <td>Meeting Format</td>
+          <td>In Person</td>
+        </tr>
+      </table>
+    </td>
+    <td>
+      <table align="center">
+        <tr>
+          <th colspan="2">Roll Call</th>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <th>Attendee</th>
+        </tr>
+        <tr>
+          <td>:white_check_mark: Present</td>
+          <td>David, Annabel, Nirav, Nathan, Brian, Jeremy</td>
+        </tr>
+        <tr>
+          <td>:x: Absent</td>
+          <td>-</td>
+        </tr>
+      </table>
+    </td>
   </tr>
 </table>
 
-### Agenda Items
-
-1. **Introduction and Roll Call:**
-
-| Status             | Attendee  |
-|--------------------|-----------|
-| :white_check_mark: Present | David, Annabel, Nirav, Nathan, Brian, Jeremy |
-| :x: Absent | - |
-
-2. **Key Discussion Points:**
+### Key Discussion Points
 
 | Point | Description |
 |-------|------------------------------------------------------------|
