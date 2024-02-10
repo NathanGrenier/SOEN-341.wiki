@@ -10,7 +10,7 @@ There are also short lived **feature branches** that are used as isolated enviro
 
 ## Typical Workflow Example
 
-1. Start by **creating a feature branch** off of develop using `git checkout -b feature/<branch name>`
+1. Start by **creating a feature branch** off of the `develop` branch using `git checkout -b feature/<branch name>`
 2. **Implement your feature** on this branch and push the code when done.
 3. **Create a pull request** and review the changes on Github.
 4. Once the Github actions succeed, **merge the code** into develop.
