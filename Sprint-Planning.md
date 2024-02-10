@@ -1,3 +1,5 @@
+**This wiki page is used to plan the upcoming sprints.**
+
 # Sprint 2
 ## Issue Table
 |Title                                       |URL                                                |Assignees     |Labels                  |Estimate|Size|Priority|Start date |End date   |
