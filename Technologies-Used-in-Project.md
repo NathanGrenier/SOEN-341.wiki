@@ -39,6 +39,7 @@ Deployments to all environments (preview, production) are automated using GitHub
 
 * **Neon**: Manages multiple PostgreSQL databases for each deployment.
 
+### Summary
 ![image](https://github.com/NathanGrenier/SOEN-341/assets/93354848/542463fd-f842-432e-be91-cb3e2219f32c)
 
 
