@@ -1,3 +1,7 @@
+### Summary
+* This was made before the actual development occurred. 
+![image](https://github.com/NathanGrenier/SOEN-341/assets/93354848/542463fd-f842-432e-be91-cb3e2219f32c)
+
 ## Web Framework
 * **Svelte Kit**: A framework running Svelte, designed for building more efficient, faster web applications with less code.
 
@@ -38,9 +42,6 @@ Deployments to all environments (preview, production) are automated using GitHub
 ### Serverless Database Hosting
 
 * **Neon**: Manages multiple PostgreSQL databases for each deployment.
-
-### Summary
-![image](https://github.com/NathanGrenier/SOEN-341/assets/93354848/542463fd-f842-432e-be91-cb3e2219f32c)
 
 
 
