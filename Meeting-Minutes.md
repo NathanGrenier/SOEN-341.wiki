@@ -53,29 +53,22 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
   </tr>
 </table>
 
-### Key Discussion Points
-
-| Point | Description |
-|-------|------------------------------------------------------------|
-| 1 | Task Rundown Presentation - |
-| 2 | Note-Taking Assignment - |
-| 3 | Sprint 1 Immediate Issues - |
-| 4 | Sprint 2 Preparation - |
-| 5 | Database Schema Design Assignment - Brian is assigned to design the database schemas using Prismalizer following clarifications with the TA on Friday.|
-| 6 | User Story Assignment - We have divided the six main user stories of the first sprint among the six members.|
-| 7 | Wireframes Production - We are waiting until Friday to determine who and how we will be producing the wireframes (both front and backend related ones).|
-
 ### Progress Report
 - David presented the task rundown.
 
 - David created immediate issues that need to be done for Sprint 1.
 
+- The team divided the six main user stories of the first sprint among the six members.
 
 ### Problems Encountered
 - Preparation for the next sprint is unclear and will need further clarification by the TA.
+
 ### Sharing of Information
 - Nirav is assigned to write the notes for the first meeting.
 
+- Brian is assigned to design the database schemas using Prismalizer following clarifications with the TA on Friday.
+
+- The team is waiting until Friday to determine who and how we will be producing the wireframes (both front and backend related ones).
 
 [Back to Top](#top)
 
