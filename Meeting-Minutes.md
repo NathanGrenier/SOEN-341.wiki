@@ -7,7 +7,8 @@ The "Meeting Information" and "Rolecall" tables serve as the anchors, clearly pr
 
 The "Key Discussion Points" section employs a structured table to spotlight the primary topics discussed during the meeting. 
 
-## Meeting 1
+# Sprint 1 (January 28, 2024 to February 12, 2024)
+## Meeting 1.1
 
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
@@ -56,17 +57,29 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 | Point | Description |
 |-------|------------------------------------------------------------|
-| 1 | Task Rundown Presentation - David presented the task rundown.|
-| 2 | Note-Taking Assignment - Nirav is assigned to write the notes for the first meeting.|
-| 3 | Sprint 1 Immediate Issues - David created immediate issues that need to be done for Sprint 1.|
-| 4 | Sprint 2 Preparation - Preparation for the next sprint is unclear and will need further clarification by the TA.|
+| 1 | Task Rundown Presentation - |
+| 2 | Note-Taking Assignment - |
+| 3 | Sprint 1 Immediate Issues - |
+| 4 | Sprint 2 Preparation - |
 | 5 | Database Schema Design Assignment - Brian is assigned to design the database schemas using Prismalizer following clarifications with the TA on Friday.|
 | 6 | User Story Assignment - We have divided the six main user stories of the first sprint among the six members.|
 | 7 | Wireframes Production - We are waiting until Friday to determine who and how we will be producing the wireframes (both front and backend related ones).|
 
+### Progress Report
+- David presented the task rundown.
+
+- David created immediate issues that need to be done for Sprint 1.
+
+
+### Problems Encountered
+- Preparation for the next sprint is unclear and will need further clarification by the TA.
+### Sharing of Information
+- Nirav is assigned to write the notes for the first meeting.
+
+
 [Back to Top](#top)
 
-## Meeting 2
+## Meeting 1.2
 
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
@@ -110,29 +123,41 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
   </tr>
 </table>
 
-### Key Discussion Points
+### Progress Report
+- David delegated remaining sections of the Project Approach and Technology Stack Selection file.
 
-| Point | Description |
-|-------|------------------------------------------------------------|
-| 1 | David delegated remaining sections of the Project Approach and Technology Stack Selection file.|
-| 2 | Brian worked on the sections assigned in the Project Approach and Technology Stack Selection file.|
-| 3 | Clarification Topics - The team compiled a list of topics requiring clarification by the TA.|
-| 4 | GitHub Repository - The team cloned the latest version of the project's GitHub repository on individual machines.|
-| 5 | GitHub Collaborators - Added the TA and Professor's GitHub accounts as collaborators to the repository.|
-| 6 | TA Meeting - The team is assigned the weekly TA meeting at H847 from 6:25 PM to 6:45 PM.|
-| 7 | Task Logging - The "Estimate" label will be used to log time spent on tasks quantitatively.|
-| 8 | Meeting Minutes - Meeting minutes are already logged on the GitHub wiki from the first meeting.|
-| 9 | Sprint Planning - Tasks for the next sprint will need to be listed in the Wiki page and GitHub Projects.|
-| 10 | User Stories - User stories can be created based on our criteria, but must include sprint requirements.|
-| 11 | Release Strategy - Sprints will be released through GitHub releases instead of folders.|
-| 12 | Reference Frame - Time required for issue completion will determine story points for an issue. (1 hour = 1 story point)|
-| 13 | Documentation Tasks - Re-delegation of tasks to write documentation for Sprint 1 user stories.|
-| 14 | Hyperlinking - "Planning for Sprint 2" needs to be hyperlinked to the list of labeled issue items.|
-| 15 | Database Schema Visualization - Brian and Nathan explained initial database schemas using Prismalizer.|
+- Brian worked on the sections assigned in the Project Approach and Technology Stack Selection file.
+
+- The team compiled a list of topics requiring clarification by the TA.
+
+- The team cloned the latest version of the project's GitHub repository on individual machines.
+
+- Added the TA and Professor's GitHub accounts as collaborators to the repository.
+
+- The team is assigned the weekly TA meeting at H847 from 6:25 PM to 6:45 PM.
+
+- Meeting minutes are already logged on the GitHub wiki from the first meeting.
+
+- Brian and Nathan explained initial database schemas using Prismalizer.
+
+### Problems Encountered
+- Tasks for the next sprint will need to be listed in the Wiki page and GitHub Projects.
+
+### Sharing of Information
+- The "Estimate" label will be used to log time spent on tasks quantitatively.
+
+- User stories can be created based on our criteria, but must include sprint requirements.
+
+- Time required for issue completion will determine story points for an issue. (1 hour = 1 story point)
+
+- Re-delegation of tasks to write documentation for Sprint 1 user stories.
+
+- "Planning for Sprint 2" needs to be hyperlinked to the list of labeled issue items.
+
 
 [Back to Top](#top)
 
-## Meeting 3
+## Meeting 1.3
 
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
@@ -176,23 +201,30 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
   </tr>
 </table>
 
-### Key Discussion Points
+### Progress Report
+- Brian explained the user story he wrote regarding the operations that can be done on reservations through the scope of the website user.
 
-| Point | Description |
-|-------|------------------------------------------------------------|
-| 1 | David requested the team members to explain the user stories they have written and to elaborate on the tasks they could.|
-| 2 | Brian explained the user story he wrote regarding the operations that can be done on reservations through the scope of the website user.|
-| 3 | Discuss with the TA if we have to redo a user story that we already worked on in advance, or completely remove it and re-write it for the next sprint.|
-| 4 | David explained the user story he wrote regarding the operations that can be done by all three scopes (CSR, customer, and Sysadmin).|
-| 5 | Jeremy explained the user story he wrote regarding the customer's ability to browse vehicles that should be available to rent.|
-| 6 | Annabel and Nathan have not written their user stories yet, but have explained that they will have something minimal done by Friday for further TA clarification.|
-| 7 | The team discussed how to link sub-issues to user stories on our GitHub repository. The approach is to convert checkbox items in a user story into GitHub issues, which can then be checked off.|
-| 8 | It was decided that issue items will only be created from story items, not from issues themselves.|
-| 9 | Team members are assigned the task, to be completed by Friday, of creating individual tasks for their respective user stories.|
+- David explained the user story he wrote regarding the operations that can be done by all three scopes (CSR, customer, and Sysadmin).
+
+- Jeremy explained the user story he wrote regarding the customer's ability to browse vehicles that should be available to rent.
+
+- The team discussed how to link sub-issues to user stories on our GitHub repository. The approach is to convert checkbox items in a user story into GitHub issues, which can then be checked off.
+
+### Problems Encountered
+- David requested the team members to explain the user stories they have written and to elaborate on the tasks they could.
+
+- Discuss with the TA if we have to redo a user story that we already worked on in advance, or completely remove it and re-write it for the next sprint.
+
+- Annabel and Nathan have not written their user stories yet, but have explained that they will have something minimal done by Friday for further TA clarification.
+
+### Sharing of Information
+- It was decided that issue items will only be created from story items, not from issues themselves.
+
+- Team members are assigned the task, to be completed by Friday, of creating individual tasks for their respective user stories.
 
 [Back to Top](#top)
 
-## Meeting 4
+## Meeting 1.4
 
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
@@ -237,19 +269,191 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
   </tr>
 </table>
 
-### Key Discussion Points
+### Progress Report
+- None as of this meeting.
 
-| Point | Description |
-|-------|------------------------------------------------------------|
-| 1 | The TA recommended the team to have more than six user stories to enrich the project's scope and functionality. |
-| 2 | It was determined that epics would not be made within the scope of our project. |
-| 3 | The team agreed that the number of commits should be balanced when nearing the end of the project to ensure equitable contribution. |
-| 4 | Subtasks should include references to the corresponding user story in their titles (e.g., "Subtask of User Story #X"). |
-| 5 | The syntax provided by the teacher for user stories must be strictly enforced. |
-| 6 | Acceptance criteria for user stories should be contextual and not strictly related to continuous integration or continuous feedback. |
-| 7 | Referencing operations related to other user stories is acceptable, particularly on an implementation level, without needing to analyze dependencies. |
-| 8 | Activities completed during the first sprint will require logged hours. |
-| 9 | It was decided to have a Sprint 1 folder containing all necessary documents for the sprint, including meeting minutes and an activity log detailing time spent by each member on each activity. |
-| 10 | Subissues do not require elaborate descriptions; they only need to be created and linked to the corresponding user story. |
+### Problems Encountered
+- Subtasks should include references to the corresponding user story in their titles (e.g., "Subtask of User Story #X").
+
+- The syntax provided by the teacher for user stories must be strictly enforced.
+
+- Acceptance criteria for user stories should be contextual and not strictly related to continuous integration or continuous feedback.
+
+- Activities completed during the first sprint will require logged hours.
+
+
+### Sharing of Information
+- The TA recommended the team to have more than six user stories to enrich the project's scope and functionality.
+
+- It was determined that epics would not be made within the scope of our project.
+
+- Referencing operations related to other user stories is acceptable, particularly on an implementation level, without needing to analyze dependencies.
+
+- It was decided to have a Sprint 1 folder containing all necessary documents for the sprint, including meeting minutes and an activity log detailing time spent by each member on each activity.
+
+- Subissues do not require elaborate descriptions; they only need to be created and linked to the corresponding user story.
+
 
 [Back to Top](#top)
+
+# Sprint 2 (February 12, 2024 to March 11, 2024)
+## Meeting 2.1
+<table align="center" cellspacing="0" cellpadding="0">
+  <tr>
+    <td>
+      <table>
+        <tr>
+          <th colspan="2">Meeting Information</th>
+        </tr>
+        <tr>
+          <td>Meeting Date</td>
+          <td>06/02/2024</td>
+        </tr>
+        <tr>
+          <td>Meeting Time</td>
+          <td>6:05 PM - 7:15 PM (1h10min)</td>
+        </tr>
+        <tr>
+          <td>Meeting Format</td>
+          <td>In Person</td>
+        </tr>
+      </table>
+    </td>
+    <td>
+      <table align="center">
+        <tr>
+          <th colspan="2">Roll Call</th>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <th>Attendee</th>
+        </tr>
+        <tr>
+          <td>:white_check_mark: Present</td>
+          <td>David, Brian, Jeremy, Annabel, Nathan, Nirav</td>
+        </tr>
+        <tr>
+          <td>:x: Absent</td>
+          <td>-</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+### Progress Report
+- The team reviewed sprint instructions.
+
+### Problems Encountered
+- Impersonation functionality will not be implemented; only login will be.
+
+- Old migrations in Prisms require dropping and recreating tables; main migration table should be deleted.
+
+- David expressed concerns regarding task delegation and whether multiple stories can be assigned to the same person.
+
+### Sharing of Information
+- A stateless session cookie will be used for login functionality.
+
+- Wireframes were deemed important as they provide a reference for developers; they should be created first.
+
+- Wireframes precede the implementation of the page's interface.
+
+- Each page should have its own URL to prevent merge conflicts.
+
+- Home page shown when not logged in; dashboard shown when logged in; wireframes for both should be created.
+
+- Sign-in required for booking; browsing vehicles allowed without login.
+
+- Car details page to be displayed when viewing more information on a vehicle.
+
+- Settings and "Change my Password" accessible from the sidebar menu.
+
+- Backend tasks, including login, reservation, and CRUD operations, assigned to Brian and Nathan.
+
+- Frontend tasks assigned to Annabel and Jeremy.
+
+- David and Nirav to assist in linking backend and frontend instead of handling placeholder query construction.
+
+- Next sprint features to be determined after completing six user stories or the last week of the sprint.
+
+- Consideration of using an API for reading maps.
+
+- Exploration of Vercel's image storing capabilities planned.
+
+## Meeting 2.2
+<table align="center" cellspacing="0" cellpadding="0">
+  <tr>
+    <td>
+      <table>
+        <tr>
+          <th colspan="2">Meeting Information</th>
+        </tr>
+        <tr>
+          <td>Meeting Date</td>
+          <td>21st February 2024</td>
+        </tr>
+        <tr>
+          <td>Meeting Time</td>
+          <td>10:15 AM - 10:45 AM (30 min)</td>
+        </tr>
+        <tr>
+          <td>Meeting Format</td>
+          <td>In Person</td>
+        </tr>
+      </table>
+    </td>
+    <td>
+      <table align="center">
+        <tr>
+          <th colspan="2">Roll Call</th>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <th>Attendee</th>
+        </tr>
+        <tr>
+          <td>:white_check_mark: Present</td>
+          <td>Nirav, David, Annabel, Jeremy, Brian</td>
+        </tr>
+        <tr>
+          <td>:x: Absent</td>
+          <td>Nathan</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+### Progress Report
+
+- Nirav formatted the first meeting of the first sprint.
+
+- Jeremy attempted to prepare for the development of his user story but plans to start along with others for better coordination.
+
+- Annabel hasn't started work on her user story yet.
+
+- Brian and Nathan have implemented basic authentication, but the account creation/change password form remains incomplete.
+
+- David has been monitoring the GitHub repository but hasn't implemented anything yet.
+
+### Problems Encountered
+
+- Need to find a library for sending emails for account-related actions.
+
+- User stories have items touching on functionality of others. Consistent communication is emphasized before implementing such features.
+
+- Task distribution was somewhat ambiguous, but David suggests proceeding with assigned tasks. Progress might be slow due to academic midterms.
+
+### Sharing of Information
+
+- David proposes another SCRUM meeting on Tuesday or Sunday.
+
+- Communication-related guidelines for development are to be established.
+
+- Brian's authentication feature should be completed by Tuesday for knowledge sharing.
+
+- Workflow for documenting feature design and implementation to be added to the development guidelines.
+
+- Brian verbally explained his authentication feature.
+
+- Git squashing mechanism explained by Brian. David suggests exploring this in the development guidelines. Nathan is tasked with squashing initial commits for commit balance.
