@@ -383,7 +383,7 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
         </tr>
         <tr>
           <td>Meeting Date</td>
-          <td>21st February 2024</td>
+          <td>21/02/2024</td>
         </tr>
         <tr>
           <td>Meeting Time</td>
