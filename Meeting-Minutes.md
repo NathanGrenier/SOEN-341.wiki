@@ -449,4 +449,4 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 - Brian verbally explained his authentication feature.
 
-- Git squashing mechanism explained by Brian. David suggests exploring this in the development guidelines. Nathan is tasked with squashing initial commits for commit balance.
+- Git squashing mechanism explained by Brian. David suggests exploring this in the development guidelines.
