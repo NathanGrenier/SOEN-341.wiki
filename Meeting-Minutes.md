@@ -431,7 +431,7 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 ### Problems Encountered
 
-- Need to find a library for sending emails for account-related actions.
+- Brian yet to implement how to implement the registration/change password functionality.
 
 - User stories have items touching on functionality of others. Consistent communication is emphasized before implementing such features.
 
