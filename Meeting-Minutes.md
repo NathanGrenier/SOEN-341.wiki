@@ -373,6 +373,8 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 - Exploration of Vercel's image storing capabilities planned.
 
+[Back to Top](#top)
+
 ## Meeting 2.2
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
@@ -451,6 +453,8 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 - Git squashing mechanism explained by Brian. David suggests exploring this in the development guidelines.
 
+[Back to Top](#top)
+
 ## Meeting 2.3
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
@@ -509,6 +513,8 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 ### Sharing of Information
 - Annabel and Jeremy will have a call to discuss the color palette and common UI components to be used.
+
+[Back to Top](#top)
 
 ## Meeting 2.4
 <table align="center" cellspacing="0" cellpadding="0">
@@ -586,3 +592,5 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 - We can have a branch-specific filter when viewing vehicles.
 
 - Need to make sure how to actually implement the acceptance tests in an issue.
+
+[Back to Top](#top)
