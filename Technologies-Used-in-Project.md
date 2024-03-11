@@ -14,6 +14,7 @@
 ## Component Library
 * **Skeleton UI**: Provides pre-made components and style tokens for the site.
 * **[Flowbite Icons](https://flowbite.com/icons/)**: Provides pre-made svg icons.
+* **[Iconmonstr](https://iconmonstr.com/)** Another site used for svg icons.
 
 ## Relational Database
 * **PostgreSQL (Containerized)**: A containerized version of PostgreSQL database, offering a robust and scalable solution for managing application data.
