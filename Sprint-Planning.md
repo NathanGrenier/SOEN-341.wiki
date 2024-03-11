@@ -11,12 +11,14 @@
 |[USER STORY] CRUD Operations of Customers and Vehicles from System Administrator's Persective                |https://github.com/NathanGrenier/SOEN-341/issues/80|David|backend, frontend, story         |5 points |L   |⭐⭐⭐ High|February 13, 2024 |           |
 |[USER STORY] Login and Start a Reservation                |https://github.com/NathanGrenier/SOEN-341/issues/129|Nathan|backend, frontend, story         |8 points |XL   |⭐⭐⭐ High|February 13, 2024 |           |
 
-## Other Notes
-
 # Sprint 3
 ## Issue Table
-
-## Other Notes
+|Title                               |URL                                                 |Assignees    |Labels                  |Estimate|Size|Priority |Start date|End date|
+|------------------------------------|----------------------------------------------------|-------------|------------------------|--------|----|---------|----------|--------|
+|[USER STORY] Implement Image Storage|https://github.com/NathanGrenier/SOEN-341/issues/155|NathanGrenier|backend, devops, task   |5       |L   |⭐⭐⭐ High |          |        |
+|[USER STORY] Check-in Process       |https://github.com/NathanGrenier/SOEN-341/issues/157|briantkatch  |backend, frontend, story|4       |M   |⭐⭐ Medium|          |        |
+|[USER STORY] Check-Out Process      |https://github.com/NathanGrenier/SOEN-341/issues/167|briantkatch  |backend, frontend, story|4       |M   |⭐⭐ Medium|          |        |
+|[USER STORY] Find a Branch          |https://github.com/NathanGrenier/SOEN-341/issues/169|Niravanaa    |backend, frontend, story|5       |L   |⭐⭐⭐ High |          |        |
 
 # Sprint 4
 ## Issue Table
