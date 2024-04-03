@@ -751,7 +751,7 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
         </tr>
         <tr>
           <td>Meeting Format</td>
-          <td>Online</td>
+          <td>In-Person</td>
         </tr>
       </table>
     </td>
