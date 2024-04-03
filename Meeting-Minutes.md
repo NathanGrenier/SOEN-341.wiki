@@ -786,7 +786,7 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 - Jeremy implemented a new car type filter in the "Browse Vehicles" page.
 
-- David is continuing helping Nirav out. and has been assigned to work on coming up with the content of the presentation.
+- David is continuing helping Nirav out and has been assigned to work on coming up with the content of the presentation.
 
 ### Problems Encountered
 - Development has slowed down due to external circumstances, the team will accelerate during the weekend.
