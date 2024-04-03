@@ -732,3 +732,63 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 ### Sharing of Information
 - The team sought for clarification from the TA regarding the grading scheme of Sprint 2, and negotiated the level of effort that was put in Sprint 2 to obtain a few points.
 
+# Sprint 4 (March 26, 2024 to April 10, 2024)
+## Meeting 4.1
+<table align="center" cellspacing="0" cellpadding="0">
+  <tr>
+    <td>
+      <table>
+        <tr>
+          <th colspan="2">Meeting Information</th>
+        </tr>
+        <tr>
+          <td>Meeting Date</td>
+          <td>03/04/2024</td>
+        </tr>
+        <tr>
+          <td>Meeting Time</td>
+          <td>10:25 to  PM ( min)</td>
+        </tr>
+        <tr>
+          <td>Meeting Format</td>
+          <td>Online</td>
+        </tr>
+      </table>
+    </td>
+    <td>
+      <table align="center">
+        <tr>
+          <th colspan="2">Roll Call</th>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <th>Attendee</th>
+        </tr>
+        <tr>
+          <td>:white_check_mark: Present</td>
+          <td>Nirav, David, Annabel, Jeremy, Brian, Nathan</td>
+        </tr>
+        <tr>
+          <td>:x: Absent</td>
+          <td></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+### Progress Report
+- Brian
+### Problems Encountered
+- Development has slowed down due to external circumstances, the team will accelerate during the weekend.
+
+- Jeremy explained his issues 
+
+### Sharing of Information
+- The team went over the professor's recent announcements regarding presentations requirements, additional Sprint 4 requirements.
+
+- The team agreed on everyone presenting in front, since we all worked on the project.
+
+- Annabel volunteered to design the PowerPoint slides in Canva, the team has agreed on this.
+
+- 
