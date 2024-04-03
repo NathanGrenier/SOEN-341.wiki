@@ -747,7 +747,7 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
         </tr>
         <tr>
           <td>Meeting Time</td>
-          <td>10:25 to  PM ( min)</td>
+          <td>10:25 to 11 AM (35 min)</td>
         </tr>
         <tr>
           <td>Meeting Format</td>
