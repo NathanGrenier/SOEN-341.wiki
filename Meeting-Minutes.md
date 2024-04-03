@@ -778,11 +778,20 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 </table>
 
 ### Progress Report
-- Brian
+- Brian completed a swap into S3 Blob storage. He is assigned to help out the team in whatever they are working on.
+
+- Nirav got Three.js running in the development environment, and is working on loading up models.
+
+- Nathan isn't sure he can finish all that he assigned himself, but can get refactoring the sysadmin styling done.
+
+- Jeremy implemented a new car type filter in the "Browse Vehicles" page.
+
+- David is continuing helping Nirav out. and has been assigned to work on coming up with the content of the presentation.
+
 ### Problems Encountered
 - Development has slowed down due to external circumstances, the team will accelerate during the weekend.
 
-- Jeremy explained his issues 
+- Jeremy explained his issues regarding adding new fields in the pre-existing database schema.
 
 ### Sharing of Information
 - The team went over the professor's recent announcements regarding presentations requirements, additional Sprint 4 requirements.
@@ -791,4 +800,10 @@ The "Key Discussion Points" section employs a structured table to spotlight the 
 
 - Annabel volunteered to design the PowerPoint slides in Canva, the team has agreed on this.
 
-- 
+- The team will create review PRs to show that code reviews are being done.
+
+- David will be spear-heading the presentation.
+
+- David sent an email to the TA regarding our unique feature.
+
+- David will be emailing the TA for a last meeting for Tuesday, the 16th of April, 2024.
