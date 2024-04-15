@@ -22,5 +22,3 @@
 # Class Diagram of Reserving Feature
 ![reserve](https://github.com/NathanGrenier/SOEN-341/assets/93354848/823a73f6-a514-4353-a7e1-1d0906d05f92)
 
-# Universal Class Diagram of Entire Project:
-
